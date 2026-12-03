@@ -1,0 +1,16 @@
+{
+  "build": "3epm-8ab626",
+  "stack": [
+    "lua",
+    "typescript",
+    "javascript",
+    "csharp"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 313,
+  "mark": "page-3epm-8ab626"
+}
